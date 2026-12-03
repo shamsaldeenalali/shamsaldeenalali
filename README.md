@@ -21,13 +21,13 @@ My focus is on understanding the business problem, defining requirements, valida
 
 ## Featured work
 
-
 | Project | Scope |
 | :--- | :--- |
 | [**Finance Reconciliation System**](https://github.com/shamsaldeenalali/finance-reconciliation-system) | Financial reconciliation, requirements analysis, data validation and automated testing. |
 | [**Operational RPA Automation**](https://github.com/shamsaldeenalali/operational-rpa-automation) | Workflow automation, calendar validation, exception handling and automated testing. |
- | | [**YIOS – Internal Operations Platform**](https://github.com/shamsaldeenalali/yios-operations-platform) | Role-based access, dashboards, ticket management, audit logging and automated testing. | |
+| [**YIOS – Internal Operations Platform**](https://github.com/shamsaldeenalali/yios-operations-platform) | Role-based access, dashboards, ticket management, audit logging and automated testing. |
 | **YamamaGate – In development** | React Native, Expo and mobile registration workflows. |
+
 ## Technical competencies
 
 | Area | Skills |
@@ -51,4 +51,5 @@ Business Systems Analyst · Application Support Analyst · IT Systems Analyst ·
 Open to international opportunities and relocation to Germany.
 
 ---
+
 <p align="center"><strong>Understand the problem. Design the solution. Validate the result.</strong></p>
