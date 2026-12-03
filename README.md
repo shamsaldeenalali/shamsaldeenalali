@@ -21,15 +21,13 @@ My focus is on understanding the business problem, defining requirements, valida
 
 ## Featured work
 
+
 | Project | Scope |
 | :--- | :--- |
-| **Finance Reconciliation System** | Financial data reconciliation, Excel imports, duplicate prevention and reporting. |
-| **Operational RPA Automation** | Excel-driven browser workflows, record matching, date validation and exception handling. |
-| **Internal Operations Platform** | Role-based dashboards, approvals, ticketing and application support. |
-| **YamamaGate** · In development | Mobile application prototype using React Native and Expo, focusing on registration workflows. |
-
-Public case studies are being prepared with synthetic data and authorized, sanitized examples.
-
+| [**Finance Reconciliation System**](https://github.com/shamsaldeenalali/finance-reconciliation-system) | Financial reconciliation, requirements analysis, data validation and automated testing. |
+| [**Operational RPA Automation**](https://github.com/shamsaldeenalali/operational-rpa-automation) | Workflow automation, calendar validation, exception handling and automated testing. |
+| **YIOS – Internal Operations Platform** | Role-based access, dashboards, ticketing and application support. |
+| **YamamaGate – In development** | React Native, Expo and mobile registration workflows. |
 ## Technical competencies
 
 | Area | Skills |
