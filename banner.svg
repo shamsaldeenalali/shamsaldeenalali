@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="title desc">
+<title id="title">Shamsalden Alali</title><desc id="desc">IT Systems Analyst, Business Systems and Workflow Automation</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b172a"/><stop offset="1" stop-color="#173b59"/></linearGradient></defs>
+<rect width="1200" height="290" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#60c8f4" opacity=".18" stroke-width="2">
+<path d="M840 0v54h90v65h91v75h179M955 0v28h116v64h129M780 290v-63h120v-62h120v-46M1060 290v-58h70v-48h70"/>
+<circle cx="930" cy="119" r="7"/><circle cx="900" cy="165" r="7"/><circle cx="1071" cy="92" r="7"/>
+</g>
+<rect x="55" y="49" width="5" height="176" rx="2" fill="#64d3ff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="82" y="74" fill="#86d6fc" font-size="17" font-weight="bold" letter-spacing="3">BUSINESS SYSTEMS / INTELLIGENT AUTOMATION</text>
+<text x="80" y="138" fill="#ffffff" font-size="52" font-weight="bold">Shamsalden Alali</text>
+<text x="82" y="181" fill="#b0d8ed" font-size="25">IT Systems Analyst  ·  RPA &amp; Workflow Automation</text>
+<text x="82" y="221" fill="#d3e0ea" font-size="19">Understand the problem. Design the solution. Validate the result.</text>
+</g>
+</svg>
